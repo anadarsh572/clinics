@@ -4,389 +4,224 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#8e2231">
-<meta name="description" content="احجز ميعادك أونلاين في دقيقة — والحجز يوصل المركز على واتساب على طول، من غير مكالمات ولا انتظار.">
 <title>مركز د. أحمد توفيق لأمراض القلب — أمراض القلب</title>
 <style>:root{
-  --p:#0e7c66;--p-d:#0a5e4d;--p-s:#e6f4f0;--a:#f0a12e;--a-s:#fff4e0;
-  --ink:#10201d;--muted:#5b6f6b;--line:#dfe9e6;--bg:#f4f8f7;--card:#fff;
-  --r:18px;--sh:0 8px 24px rgba(16,32,29,.07);
+  --p:#0e7490;--p-d:#0a5b73;--p-s:#e6f4f8;--a:#38b2c9;
+  --ink:#12211f;--muted:#6b7c78;--line:#e6ecef;--bg:#ffffff;--soft:#f5f8f9;
+  --r:16px;--sh:0 10px 30px rgba(15,35,40,.08);
 }
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font-family:'Noto Sans Arabic','Cairo','Segoe UI',Tahoma,Arial,sans-serif;
-  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-a{color:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding:0 18px 46px}
+body{background:var(--bg);color:var(--ink);font-family:'Noto Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;line-height:1.7}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 /* ribbon */
-.ribbon{position:sticky;top:0;z-index:41;background:#fff8e8;border-bottom:1px solid #f3dfb5;color:#7a5a12;font-size:12.5px;
-  font-weight:700;text-align:center;padding:7px 12px;letter-spacing:.1px}
-/* top bar */
-.top{position:sticky;top:29px;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);
-  border-bottom:1px solid var(--line)}
-.top-in{max-width:1180px;margin:0 auto;padding:11px 18px;display:flex;align-items:center;gap:14px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16.5px;white-space:nowrap;cursor:pointer}
-.logo{width:40px;height:40px;border-radius:13px;background:linear-gradient(150deg,var(--p),var(--p-d));color:#fff;
-  display:grid;place-items:center;font-size:19px;font-weight:800;box-shadow:0 4px 12px rgba(10,94,77,.25)}
-.brand small{display:block;font-size:11px;color:var(--muted);font-weight:700;margin-top:1px}
-.tabs{display:flex;gap:6px;margin-inline-start:auto;flex-wrap:wrap}
-.tab{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
-  padding:8px 14px;font:700 13px inherit;cursor:pointer;transition:.15s;font-family:inherit}
-.tab:hover{border-color:var(--p);color:var(--p)}
-.tab.on{background:var(--p);border-color:var(--p);color:#fff;box-shadow:0 4px 12px rgba(10,94,77,.2)}
-.tab.staff{border-style:dashed}
-/* screens */
-.screen{display:none;padding-top:16px;animation:fade .25s ease}
-.screen.on{display:block}
-@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
-.h2{font-size:23px;font-weight:800;margin:0 0 4px}
-.sub{color:var(--muted);font-size:13.5px;margin:0 0 16px;line-height:1.6}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);padding:16px}
-.grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-h3{margin:0 0 12px;font-size:16px;font-weight:800}
-/* hero / landing */
-.hero{position:relative;overflow:hidden;border-radius:24px;padding:34px 34px 30px;color:#fff;
-  background:linear-gradient(135deg,var(--p-d) 0%,var(--p) 62%,var(--p) 100%);box-shadow:0 18px 40px rgba(10,94,77,.22)}
-.hero:before{content:'';position:absolute;width:420px;height:420px;border-radius:50%;
-  background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.18),rgba(255,255,255,0) 70%);
-  top:-160px;inset-inline-start:-90px}
-.hero:after{content:'';position:absolute;inset:0;background:
-  radial-gradient(circle at 92% 108%,rgba(255,255,255,.12),transparent 55%)}
-.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:center}
-.hero .kicker{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.16);
-  border:1px solid rgba(255,255,255,.22);padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700}
-.hero h1{margin:14px 0 8px;font-size:38px;line-height:1.22;font-weight:800;letter-spacing:-.4px}
-.hero p.lead{margin:0;font-size:15.5px;line-height:1.75;color:rgba(255,255,255,.9);max-width:520px}
-.hero .cta-row{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
-.btn{border:0;border-radius:13px;padding:13px 22px;font:800 15px inherit;background:var(--p);color:#fff;
-  cursor:pointer;transition:.15s;font-family:inherit;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.ribbon{background:#fff8e8;border-bottom:1px solid #f3dfb5;color:#7a5a12;font-size:12.5px;font-weight:700;
+  text-align:center;padding:7px 12px}
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.hd-in{max-width:1180px;margin:0 auto;padding:0 20px;height:76px;display:flex;align-items:center;gap:18px}
+.logo{width:44px;height:44px;border-radius:50%;background:var(--p);color:#fff;display:grid;place-items:center;
+  font-weight:800;font-size:19px;flex:0 0 44px}
+.bname{font-weight:800;font-size:16px;line-height:1.25}
+.bname small{display:block;font-size:11.5px;color:var(--muted);font-weight:600;margin-top:1px}
+.nav{display:flex;gap:22px;margin-inline-start:26px;font-size:14px;font-weight:700;color:#4d5f5c}
+.nav a:hover{color:var(--p)}
+.hd .btn{margin-inline-start:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;
+  font:800 14.5px inherit;font-family:inherit;border-radius:11px;padding:12px 22px;background:var(--p);color:#fff;transition:.15s}
 .btn:hover{background:var(--p-d)}
-.btn.wide{width:100%}
-.btn.ghost{background:#fff;color:var(--p);border:1.5px solid var(--p)}
-.btn.ghost:hover{background:var(--p-s)}
-.btn.accent{background:var(--a);color:#3d2a03}
-.btn.accent:hover{filter:brightness(.95)}
+.btn.ghost{background:transparent;color:#fff;border:1.6px solid rgba(255,255,255,.75)}
+.btn.ghost:hover{background:rgba(255,255,255,.14)}
 .btn.wa{background:#25d366;color:#06331a}
 .btn.wa:hover{background:#1fbe5b}
-.btn.sm{width:auto;padding:9px 16px;font-size:13.5px;border-radius:11px}
-.btn.lg{padding:16px 30px;font-size:17px;border-radius:15px}
-.hero-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;
-  padding:16px;backdrop-filter:blur(6px)}
-.hero-card b{display:block;font-size:13px;opacity:.85;margin-bottom:10px;font-weight:700}
-.hero-card .row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;
-  border-bottom:1px dashed rgba(255,255,255,.22);font-size:13.5px}
-.hero-card .row:last-child{border:0}
-.hero-card .row span{opacity:.85}
-.hero-card .row b{font-size:14px;opacity:1;margin:0;font-weight:800}
-.sect{margin-top:22px}
-.sect-head{display:flex;align-items:baseline;gap:10px;margin:0 0 12px}
-.sect-head h2{font-size:20px;margin:0;font-weight:800}
-.sect-head span{font-size:13px;color:var(--muted)}
-.svc{display:flex;flex-direction:column;gap:6px;padding:15px;border:1px solid var(--line);border-radius:16px;
-  background:#fff;box-shadow:var(--sh);transition:.15s;cursor:pointer}
-.svc:hover{border-color:var(--p);transform:translateY(-2px)}
-.svc b{font-size:15px;font-weight:800}
-.svc span{font-size:12.5px;color:var(--muted);line-height:1.6}
-.svc .price{margin-top:4px;font-size:14px;font-weight:800;color:var(--p-d)}
-.svc .price em{font-style:normal;font-size:11.5px;color:var(--muted);font-weight:700;margin-inline-start:6px}
-.info-line{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
-.info-line:last-child{border:0}
-.info-line .ic{width:30px;height:30px;flex:0 0 30px;border-radius:9px;background:var(--p-s);color:var(--p-d);
-  display:grid;place-items:center;font-size:14px}
-.info-line b{display:block;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:2px}
-.hours{width:100%;border-collapse:collapse;font-size:13.5px}
-.hours td{padding:8px 4px;border-bottom:1px dashed var(--line)}
-.hours tr:last-child td{border:0}
-.hours td:last-child{text-align:left;font-weight:800;color:var(--p-d)}
-.hours tr.today td{color:var(--p-d);font-weight:800}
-.hours tr.today td:first-child:before{content:'● ';color:var(--a);font-size:10px}
-.hours tr.closed td:last-child{color:var(--muted);font-weight:700}
-/* booking */
-.days{display:flex;gap:8px;overflow:auto;padding-bottom:6px;margin-bottom:14px}
-.day{flex:0 0 auto;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:8px 14px;
-  cursor:pointer;text-align:center;transition:.15s;min-width:78px;font-family:inherit}
-.day b{display:block;font-size:14.5px;font-weight:800}
-.day span{font-size:11.5px;color:var(--muted);font-weight:700}
-.day:hover{border-color:var(--p)}
-.day.on{background:var(--p-s);border-color:var(--p);color:var(--p-d);box-shadow:0 0 0 3px rgba(14,124,102,.08)}
-.day.on span{color:var(--p)}
-.slots{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-bottom:14px}
-.slot{border:1.5px solid var(--line);background:#fff;border-radius:11px;padding:8px 2px;
-  font:800 12.5px inherit;cursor:pointer;color:var(--ink);transition:.15s;font-family:inherit}
-.slot:hover{border-color:var(--p)}
-.slot.on{background:var(--p);border-color:var(--p);color:#fff;box-shadow:0 4px 12px rgba(10,94,77,.22)}
-.slot.full{background:#f7faf9;color:#b7c4c1;cursor:not-allowed;text-decoration:line-through}
-.field{margin-bottom:8px}
-.field label{display:block;font-size:12.5px;font-weight:800;margin-bottom:5px;color:var(--ink)}
-.field input,.field textarea,.field select{width:100%;border:1.5px solid var(--line);border-radius:12px;
-  padding:9px 13px;font:700 14px inherit;color:var(--ink);background:#fff;outline:none;font-family:inherit}
-.field input:focus,.field textarea:focus{border-color:var(--p);box-shadow:0 0 0 3px var(--p-s)}
-.hint{font-size:12.5px;color:var(--muted);margin-top:11px;line-height:1.7}
-.steps{display:flex;gap:6px;margin-bottom:14px;font-size:11.5px;font-weight:800;color:var(--muted);flex-wrap:wrap}
-.steps i{font-style:normal;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 10px}
-.steps i.on{background:var(--p);color:#fff;border-color:var(--p)}
-.ok{display:none}
-.ok.on{display:block}
-.okmark{width:60px;height:60px;border-radius:50%;background:var(--p-s);color:var(--p);display:grid;
-  place-items:center;font-size:30px;margin-bottom:12px;font-weight:800}
-.big{font-size:21px;font-weight:800;margin:0 0 4px}
-.kv{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:9px 0;font-size:13.5px;gap:12px}
-.kv b{font-weight:800}
-.wa-box{background:#eafaf0;border:1px solid #bfe9d0;border-radius:14px;padding:12px 14px;margin-top:12px}
-.wa-box .wa-t{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;color:#0b6b38;margin-bottom:8px}
-.wa-box pre{margin:0;white-space:pre-wrap;font:600 12.5px/1.75 inherit;color:#12502f;direction:rtl}
-/* queue */
-.chips{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:14px}
-.chip{background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 15px;min-width:116px;box-shadow:var(--sh)}
-.chip b{display:block;font-size:19px;font-weight:800;color:var(--p-d)}
-.chip span{font-size:11.5px;color:var(--muted);font-weight:700}
-table{width:100%;border-collapse:collapse;font-size:13.5px}
-th{text-align:right;font-size:11.5px;color:var(--muted);font-weight:800;padding:7px 10px;
-  border-bottom:1px solid var(--line);white-space:nowrap}
-td{padding:10px;border-bottom:1px solid #eef4f2;vertical-align:middle}
-tr.newrow td{background:#fffdf5}
-tr.newrow{outline:2px solid var(--a);outline-offset:-2px}
-.who{font-weight:800}
-.who small{display:block;font-weight:700;font-size:11px;color:var(--muted);margin-top:2px}
-.pill{display:inline-block;border-radius:999px;padding:4px 11px;font-size:11.5px;font-weight:800;white-space:nowrap}
-.p-wait{background:#fff5e2;color:#8a5a08}
-.p-in{background:var(--p-s);color:var(--p-d)}
-.p-done{background:#eef2f1;color:#6b7c78}
-.p-new{background:var(--a);color:#fff}
-.act{display:flex;gap:6px;justify-content:flex-end}
-.act button{border:1px solid var(--line);background:#fff;border-radius:9px;padding:6px 11px;
-  font:800 11.5px inherit;cursor:pointer;color:var(--p-d);font-family:inherit}
-.act button:hover{border-color:var(--p);background:var(--p-s)}
-/* patient file */
-.phead{display:flex;gap:12px;align-items:center;margin-bottom:4px}
-.avatar{width:54px;height:54px;border-radius:16px;background:var(--p-s);color:var(--p-d);display:grid;
-  place-items:center;font-size:22px;font-weight:800;flex:0 0 54px}
-.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:6px}
-.tag{background:var(--p-s);color:var(--p-d);border-radius:999px;padding:4px 10px;font-size:11px;font-weight:800}
-.tag.warn{background:#fdeceb;color:#a8322a}
-.visit{border:1px solid var(--line);border-radius:13px;padding:11px 13px;margin-bottom:8px;background:#fff}
-.visit b{font-size:14px}
-.visit p{margin:5px 0 0;font-size:12.5px;color:var(--muted);line-height:1.7}
-.visit .d{font-size:11px;color:var(--p);font-weight:800;display:block;margin-bottom:3px}
-.plist{list-style:none;margin:0;padding:0}
-.plist li{display:flex;gap:10px;align-items:center;padding:9px 10px;border-radius:12px;cursor:pointer;border:1px solid transparent}
-.plist li:hover{background:var(--p-s);border-color:var(--p-s)}
-.plist li.on{background:var(--p-s);border-color:var(--p)}
-.plist .nm{font-weight:800;font-size:13.5px}
-.plist .mt{font-size:11px;color:var(--muted);font-weight:700}
-.note-box{background:var(--p-s);border:1px solid #cfe7e0;border-radius:12px;padding:11px 13px;font-size:13px;font-weight:700;line-height:1.8;color:var(--p-d)}
-/* report */
-.bars{display:flex;align-items:flex-end;gap:10px;height:120px;padding-top:6px}
-.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%}
-.bar i{display:block;width:100%;background:linear-gradient(180deg,#12a184,var(--p));border-radius:8px 8px 4px 4px}
-.bar em{font-size:10.5px;color:var(--muted);font-style:normal;font-weight:700}
-.bar u{font-size:11px;font-weight:800;text-decoration:none;color:var(--p-d)}
-.toplist{list-style:none;padding:0;margin:0}
-.toplist li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed var(--line);font-size:13px;gap:10px}
-.toplist li b{font-weight:800;white-space:nowrap}
-.toplist li span{color:var(--muted);font-weight:700}
+.btn.sm{padding:9px 16px;font-size:13px;border-radius:9px}
+/* hero */
+.hero{position:relative;height:540px;overflow:hidden;background:#0e2a33}
+.hero img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.hero:after{content:'';position:absolute;inset:0;
+  background:linear-gradient(270deg,rgba(4,20,26,.90) 0%,rgba(4,20,26,.70) 42%,rgba(4,20,26,.34) 100%)}
+.hero-in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:0 20px;height:100%;
+  display:flex;flex-direction:column;justify-content:center;color:#fff;max-width:1180px}
+.hero h1{margin:0 0 14px;font-size:46px;line-height:1.28;font-weight:800;letter-spacing:-.5px;max-width:640px}
+.hero p{margin:0;font-size:17px;color:rgba(255,255,255,.9);max-width:560px}
+.hero .row{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+/* booking bar */
+.bookbar-wrap{max-width:1180px;margin:-58px auto 0;padding:0 20px;position:relative;z-index:20}
+.bookbar{background:#fff;border-radius:18px;box-shadow:0 18px 45px rgba(12,32,38,.16);padding:16px;
+  display:grid;grid-template-columns:1.15fr 1fr 1fr auto;gap:12px;align-items:end}
+.fld label{display:block;font-size:11.5px;font-weight:800;color:var(--muted);margin-bottom:6px}
+.fld input,.fld select{width:100%;border:1.4px solid var(--line);border-radius:10px;padding:11px 12px;
+  font:600 14px inherit;font-family:inherit;color:var(--ink);background:#fff;outline:none}
+.fld input:focus,.fld select:focus{border-color:var(--p);box-shadow:0 0 0 3px var(--p-s)}
+.bookbar .btn{height:44px;padding:0 24px}
+.bookmsg{max-width:1180px;margin:10px auto 0;padding:0 20px;font-size:12.5px;color:var(--muted);min-height:18px}
+.bookmsg b{color:#c0392b}
+/* sections */
+.sect{padding:64px 0}
+.sect.soft{background:var(--soft)}
+.sect-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:26px}
+.sect-head h2{margin:0;font-size:27px;font-weight:800;letter-spacing:-.3px}
+.sect-head .all{font-size:13px;font-weight:800;color:var(--p)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 6px 18px rgba(15,35,40,.05);
+  display:flex;flex-direction:column;transition:.18s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(15,35,40,.10)}
+.card .ph{aspect-ratio:4/3;width:100%;object-fit:cover;background:var(--p-s)}
+.card .bd{padding:15px 16px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card h3{margin:0;font-size:16px;font-weight:800}
+.card p{margin:0;font-size:13px;color:var(--muted);line-height:1.75}
+.card .more{margin-top:auto;padding-top:8px;font-size:12.5px;font-weight:800;color:var(--p)}
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.why .it{display:flex;gap:12px;align-items:flex-start}
+.why .ic{width:46px;height:46px;flex:0 0 46px;border-radius:12px;background:var(--p-s);color:var(--p);
+  display:grid;place-items:center}
+.why h3{margin:2px 0 4px;font-size:15px;font-weight:800}
+.why p{margin:0;font-size:12.8px;color:var(--muted);line-height:1.7}
+/* testimonials */
+.tst{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tst .c{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.tst .top{display:flex;align-items:center;gap:11px;margin-bottom:10px}
+.tst .av{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 44px;background:var(--p-s);
+  display:grid;place-items:center;font-weight:800;color:var(--p)}
+.tst .nm{font-weight:800;font-size:14px}
+.tst .rl{font-size:11.5px;color:var(--muted)}
+.stars{display:flex;gap:2px;color:#f2b01e;margin-bottom:8px}
+.tst p{margin:0;font-size:13px;color:#4f615d;line-height:1.8}
+/* cta */
+.ctaband{position:relative;overflow:hidden;border-radius:20px;color:#fff;padding:0}
+.ctaband .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctaband .ov{position:absolute;inset:0}
+.ctaband .in{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;
+  gap:24px;flex-wrap:wrap;padding:38px 34px}
+.ctaband h2{margin:0 0 6px;font-size:25px;font-weight:800}
+.ctaband p{margin:0;font-size:14px;color:rgba(255,255,255,.92)}
+.ctaband .acts{display:flex;gap:10px;flex-wrap:wrap}
+.ctaband .btn{background:#fff;color:var(--p-d)}
+.ctaband .btn.wa{background:#25d366;color:#06331a}
 /* footer */
-.foot{margin-top:26px;border-top:1px solid var(--line);padding-top:16px;display:flex;justify-content:space-between;
-  gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
-.foot b{color:var(--ink)}
-/* caption + cursor for demo video */
-#cap{position:fixed;inset-inline:0;bottom:0;z-index:60;display:none;
-  background:linear-gradient(180deg,rgba(8,26,23,0),rgba(8,26,23,.95) 34%);padding:26px 30px 12px}
-#cap.on{display:block}
-#cap span{display:block;max-width:1040px;margin:0 auto;color:#fff;font-size:21px;font-weight:800;
-  line-height:1.5;text-align:center;text-shadow:0 2px 10px rgba(0,0,0,.4)}
-#cur{position:fixed;z-index:70;left:0;top:0;width:24px;height:24px;pointer-events:none;display:none;
-  transition:transform .5s cubic-bezier(.22,.8,.3,1);will-change:transform}
-#cur.on{display:block}
-#cur svg{filter:drop-shadow(0 3px 5px rgba(0,0,0,.4))}
-.ripple{position:fixed;z-index:69;width:14px;height:14px;border-radius:50%;border:3px solid var(--a);
-  pointer-events:none;animation:rip .55s ease-out forwards}
-@keyframes rip{to{transform:scale(4.4);opacity:0}}
-.pulse{animation:pl 1.2s ease-in-out infinite}
-@keyframes pl{0%,100%{box-shadow:0 0 0 0 rgba(240,161,46,.55)}50%{box-shadow:0 0 0 11px rgba(240,161,46,0)}}
-.toast{position:fixed;inset-inline:0;bottom:30px;margin:auto;width:max-content;z-index:80;background:var(--p-d);
-  color:#fff;font-weight:800;font-size:14px;padding:12px 22px;border-radius:999px;
-  box-shadow:0 10px 24px rgba(10,94,77,.35)}
-/* end card (video) */
-#endcard{position:fixed;inset:0;z-index:90;display:none;place-items:center;text-align:center;color:#fff;
-  background:linear-gradient(160deg,var(--p-d),var(--p))}
-#endcard.on{display:grid}
-#endcard .in{max-width:760px;padding:0 24px}
-#endcard h1{font-size:46px;margin:0 0 14px;font-weight:800;line-height:1.3}
-#endcard p{font-size:19px;margin:0;opacity:.94;line-height:1.7}
-#endcard .sm{font-size:14px;margin-top:26px;opacity:.8}
-@media (max-width:900px){
-  .grid2,.grid3,.hero-in{grid-template-columns:1fr}
-  .slots{grid-template-columns:repeat(3,1fr)}
-  .hero h1{font-size:30px}
-  .tabs{margin-inline-start:0;width:100%}
+.ft{border-top:1px solid var(--line);padding:34px 0 22px;margin-top:20px}
+.ft-in{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.ft .nav{margin:0;font-size:13.5px}
+.soc{display:flex;gap:10px;margin-inline-start:auto}
+.soc a{width:34px;height:34px;border-radius:9px;background:var(--soft);display:grid;place-items:center;color:#546662}
+.soc a:hover{background:var(--p-s);color:var(--p)}
+.cr{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (max-width:980px){
+  .grid4{grid-template-columns:repeat(2,1fr)}
+  .why{grid-template-columns:repeat(2,1fr)}
+  .tst{grid-template-columns:1fr}
+  .bookbar{grid-template-columns:1fr 1fr}
+  .hero h1{font-size:34px}
+  .hero{height:460px}
+  .nav{display:none}
 }
-/* overlays للفيديو */
-.ov-wrap{position:fixed;inset:0;z-index:55;display:grid;place-items:center;background:rgba(8,26,23,.58)}
-.ov-card{background:#fff;border-radius:24px;padding:32px 38px;box-shadow:0 30px 60px rgba(0,0,0,.3);text-align:center}
-.ov-t{font-size:22px;font-weight:800;margin-bottom:16px}
-.ov-list{list-style:none;margin:0;padding:0;text-align:right}
-.ov-list li{display:flex;gap:12px;align-items:center;font-size:20px;font-weight:800;padding:11px 0;opacity:0}
-.ov-list b{width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:var(--p-s);color:var(--p);display:grid;place-items:center;font-size:16px}
-.brand-row{display:flex;gap:16px;justify-content:center;margin-top:6px}
-.bcard{width:232px;border:1px solid var(--line);border-radius:18px;padding:14px;background:#fff;text-align:right}
-.bh{display:flex;gap:9px;align-items:center}
-.bl{width:34px;height:34px;flex:0 0 34px;border-radius:10px;background:var(--bp);color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px}
-.bh b{font-size:14px;display:block}
-.bh small{font-size:10.5px;color:var(--muted);font-weight:700}
-.bbar{margin-top:12px;height:54px;border-radius:10px;background:linear-gradient(135deg,var(--bp),var(--bp));opacity:.9}
-.bline{height:8px;border-radius:6px;background:#e8efed;margin-top:9px}
-.w70{width:70%}.w60{width:60%}.w65{width:65%}.w45{width:45%}.w40{width:40%}.w38{width:38%}
-.bbtn{margin-top:12px;background:var(--ba);color:#3a2a05;border-radius:9px;text-align:center;padding:8px;font-size:12px;font-weight:800}
-.ov-s{margin-top:14px;font-size:13.5px;color:var(--muted);font-weight:700}
-.ec-note{margin-top:28px;font-size:13px;opacity:.72}
+@media (max-width:620px){
+  .grid4{grid-template-columns:1fr}
+  .why{grid-template-columns:1fr}
+  .bookbar{grid-template-columns:1fr}
+}
 
-/* ===== شاشة قفل لوحة العيادة ===== */
-.lock{display:flex;align-items:center;justify-content:center;min-height:calc(100vh - 150px);padding:24px 16px}
-.lockcard{width:100%;max-width:400px;background:#fff;border:1px solid var(--line);border-radius:22px;
-  padding:30px 26px 24px;text-align:center;box-shadow:0 18px 50px rgba(20,30,40,.08)}
-.lockicon{width:58px;height:58px;border-radius:18px;margin:0 auto;display:flex;align-items:center;justify-content:center;
-  background:var(--p-s);color:var(--p-d)}
-.pin{width:100%;margin-top:6px;border:1.5px solid var(--line);border-radius:14px;padding:15px 12px;font:800 24px/1 inherit;
-  letter-spacing:.55em;text-align:center;background:#fbfcfd;color:var(--ink);outline:none}
-.pin:focus{border-color:var(--p);background:#fff}
-.lockerr{min-height:20px;margin:10px 0 0;font-size:13px;font-weight:800;color:#c0392b}
-
-/* شبكة الخدمات */
-.grid-svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
-
-/* هوية العيادة */
-:root{--p:#8e2231;--p-d:#661823;--p-s:#f6edef;--a:#d05a4e;--a-s:#f9ebea;--bg:#fbf7f8}</style>
+:root{--p:#8e2231;--p-d:#711a26;--p-s:#f9ecee;--a:#d05a4e}</style>
 </head>
 <body>
-<div class="ribbon">نسخة تجريبية — بيانات وهمية</div>
-<header class="top" id="top"><div class="top-in" id="topIn"></div></header>
-<main class="wrap" id="app"></main>
-<script>window.CLINIC={"slug":"tawfik-heart","name":"مركز د. أحمد توفيق لأمراض القلب","specialty":"أمراض القلب","doctor":"د. أحمد توفيق","tagline":"احجز ميعادك أونلاين في دقيقة — والحجز يوصل المركز على واتساب على طول، من غير مكالمات ولا انتظار.","address":"شارع المدينة المنورة، مدينة مبارك، المنصورة","phone":"01067676087","whatsapp":"201067676087","hours":{"sat":["13:30","23:00"],"sun":["13:30","23:00"],"mon":["13:30","23:00"],"tue":["13:30","23:00"],"wed":["13:30","23:00"],"thu":["13:30","23:00"],"fri":null},"services":[{"name":"كشف قلب","price":300,"dur":30},{"name":"إيكو على القلب","price":600,"dur":30},{"name":"رسم قلب","price":250,"dur":20},{"name":"متابعة ضغط","price":150,"dur":15}],"colors":{"p":"#8e2231","a":"#d05a4e"},"showPrices":false,"ribbon":"نسخة تجريبية — بيانات وهمية","hoursLabel":"من 1:30 م لـ 11:00 م"};</script>
-<script>/* ===== صفحة عيادة: لاندينج + حجز واتساب ===== */
+<header class="hd"><div class="hd-in">
+  <div class="logo">م</div>
+  <div class="bname">مركز د. أحمد توفيق لأمراض القلب<small>أمراض القلب</small></div>
+  <nav class="nav">
+    <a href="#top">الرئيسية</a><a href="#services">الخدمات</a><a href="#specialties">الأطباء</a><a href="#contact">اتصل بينا</a>
+  </nav>
+  <a class="btn" href="#book">احجز ميعادك</a>
+</div></header>
+
+<section class="hero" id="top">
+  <img src="img/tawfik-heart-hero.jpg" alt="أمراض القلب">
+  <div class="hero-in">
+    <h1>قلبك في إيد<br>أمينة</h1>
+    <p>مركز د. أحمد توفيق لأمراض القلب — كشف وإيكو ورسم قلب ومتابعة ضغط، بتشخيص دقيق ومتابعة مستمرة في المنصورة.</p>
+    <div class="row">
+      <a class="btn" href="#book">احجز ميعادك</a>
+      <a class="btn ghost" href="tel:01067676087">اتصل بينا</a>
+    </div>
+  </div>
+</section>
+
+<div class="bookbar-wrap" id="book"><div class="bookbar">
+  <div class="fld"><label for="fSvc">الخدمة</label><select id="fSvc"><option value="كشف قلب">كشف قلب</option><option value="إيكو على القلب">إيكو على القلب</option><option value="رسم قلب">رسم قلب</option><option value="متابعة ضغط">متابعة ضغط</option></select></div>
+  <div class="fld"><label for="fName">اسم المريض</label><input id="fName" type="text" placeholder="اكتب اسمك" autocomplete="name"></div>
+  <div class="fld"><label for="fPhone">الموبايل</label><input id="fPhone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" dir="ltr" autocomplete="tel"></div>
+  <button class="btn" id="go">احجز على واتساب</button>
+</div><p class="bookmsg" id="msg"></p></div>
+
+<section class="sect" id="specialties"><div class="wrap">
+  <div class="sect-head"><h2>أهم التخصصات</h2><span class="all">كل التخصصات ←</span></div>
+  <div class="grid4"><article class="card"><img class="ph" src="img/tawfik-heart-sp1.jpg" alt="كشف القلب" loading="lazy"><div class="bd"><h3>كشف القلب</h3><p>فحص إكليني، وقياس ضغط ورسم قلب في نفس الزيارة.</p><span class="more">اعرف أكتر</span></div></article><article class="card"><img class="ph" src="img/tawfik-heart-sp2.jpg" alt="إيكو على القلب" loading="lazy"><div class="bd"><h3>إيكو على القلب</h3><p>موجات صوتية لتقييم عضلة القلب والصمامات.</p><span class="more">اعرف أكتر</span></div></article><article class="card"><img class="ph" src="img/tawfik-heart-sp3.jpg" alt="رسم قلب" loading="lazy"><div class="bd"><h3>رسم قلب</h3><p>رسم كهربائي للقلب، لرصد اضطرابات النظم.</p><span class="more">اعرف أكتر</span></div></article><article class="card"><img class="ph" src="img/tawfik-heart-sp4.jpg" alt="متابعة الضغط" loading="lazy"><div class="bd"><h3>متابعة الضغط</h3><p>متابعة دورية للضغط وضبط العلاج خطوة بخطوة.</p><span class="more">اعرف أكتر</span></div></article></div>
+</div></section>
+
+<section class="sect soft"><div class="wrap">
+  <div class="sect-head"><h2>ليه تختارنا</h2><span class="all">اعرف أكتر ←</span></div>
+  <div class="why"><div class="it"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><div><h3>تشخيص دقيق</h3><p>كشف وإيكو ورسم قلب في مكان واحد، عشان القرار يبقى على بيانات.</p></div></div><div class="it"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-3.6 3.9-5.6 7.5-5.6s6.7 2 7.5 5.6"/></svg></div><div><h3>متابعة مستمرة</h3><p>ملف لكل حالة ومتابعة دورية للضغط والعلاج.</p></div></div><div class="it"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h3>مواعيد مظبوطة</h3><p>الحجز بيوصلنا على واتساب، وبندخّلك في ميعادك.</p></div></div><div class="it"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.3A8.5 8.5 0 1 1 21 11.5z"/><path d="M8.6 9.2c0 3 2.2 5.2 5.2 5.2"/></svg></div><div><h3>حجز على واتساب</h3><p>ابعت بياناتك في دقيقة، والمركز يرد عليك تأكد الميعاد.</p></div></div></div>
+</div></section>
+
+<section class="sect" id="services"><div class="wrap">
+  <div class="sect-head"><h2>خدماتنا</h2><span class="all">كل الخدمات ←</span></div>
+  <div class="grid4"><article class="card"><img class="ph" src="img/tawfik-heart-sv1.jpg" alt="كشف قلب" loading="lazy"><div class="bd"><h3>كشف قلب</h3><p>فحص كامل وخطة علاج ومتابعة.</p><span class="more">احجز الخدمة</span></div></article><article class="card"><img class="ph" src="img/tawfik-heart-sv2.jpg" alt="إيكو على القلب" loading="lazy"><div class="bd"><h3>إيكو على القلب</h3><p>تقييم عضلة القلب والصمامات.</p><span class="more">احجز الخدمة</span></div></article><article class="card"><img class="ph" src="img/tawfik-heart-sv3.jpg" alt="رسم قلب" loading="lazy"><div class="bd"><h3>رسم قلب</h3><p>رسم كهربائي للقلب في نفس الزيارة.</p><span class="more">احجز الخدمة</span></div></article><article class="card"><img class="ph" src="img/tawfik-heart-sv4.jpg" alt="متابعة ضغط" loading="lazy"><div class="bd"><h3>متابعة ضغط</h3><p>قياس ومتابعة وضبط العلاج.</p><span class="more">احجز الخدمة</span></div></article></div>
+</div></section>
+
+<section class="sect soft" id="doctors"><div class="wrap">
+  <div class="sect-head"><h2>آراء المرضى</h2><span class="all">كل الآراء ←</span></div>
+  <div class="tst"><div class="c"><div class="top"><img class="av" src="img/tawfik-heart-p1.jpg" alt="محمود فتحي"><div><div class="nm">محمود فتحي</div><div class="rl">مريض</div></div></div><div class="stars"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.6 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.6 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.6 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.6 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.6 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg></div><p>الكشف كان مفصل، وعملت الإيكو والرسم في نفس الزيارة من غير ما أتنقل.</p></div><div class="c"><div class="top"><img class="av" src="img/tawfik-heart-p2.jpg" alt="فاطمة الزهراء"><div><div class="nm">فاطمة الزهراء</div><div class="rl">مريض</div></div></div><div class="stars"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.6 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.6 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.6 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.6 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.6 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg></div><p>الدكتور شرح الحالة بالتفصيل والمتابعة منتظمة، وحسّيت بتحسن في الضغط.</p></div><div class="c"><div class="top"><img class="av" src="img/tawfik-heart-p3.jpg" alt="حسام منصور"><div><div class="nm">حسام منصور</div><div class="rl">مريض</div></div></div><div class="stars"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.6 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.6 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.6 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.6 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.6 5 1.6 7.4L12 18.6 5.5 22l1.6-7.4-5.6-5 7.5-.7z"/></svg></div><p>المركز منظم والمواعيد محترمة، دخلت في معادي وخلصت بسرعة.</p></div></div>
+</div></section>
+
+<section class="sect"><div class="wrap">
+  <div class="ctaband">
+    <img class="bg" src="img/tawfik-heart-cta.jpg" alt="">
+    <div class="ov" style="background:linear-gradient(270deg,rgba(142,34,49,.93) 0%,rgba(142,34,49,.72) 52%,rgba(142,34,49,.40) 100%)"></div>
+    <div class="in">
+      <div><h2>احجز ميعادك دلوقتي</h2><p>مركز د. أحمد توفيق لأمراض القلب · من 1:30 م لـ 11:00 م · شارع المدينة المنورة، مدينة مبارك، المنصورة</p></div>
+      <div class="acts">
+        <a class="btn" href="#book">احجز ميعادك</a>
+        <a class="btn wa" href="https://wa.me/201067676087" target="_blank" rel="noopener">كلّمنا واتساب</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<footer class="ft" id="contact"><div class="wrap">
+  <div class="ft-in">
+    <div class="logo">م</div>
+    <div class="bname">مركز د. أحمد توفيق لأمراض القلب<small>أمراض القلب</small></div>
+    <nav class="nav"><a href="#top">الرئيسية</a><a href="#services">الخدمات</a><a href="#specialties">الأطباء</a><a href="#contact">اتصل بينا</a></nav>
+    <div class="soc">
+      <a href="#" aria-label="فيسبوك"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg></a>
+      <a href="#" aria-label="انستجرام"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17" cy="7" r="1" fill="currentColor"/></svg></a>
+      <a href="https://wa.me/201067676087" aria-label="واتساب"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg></a>
+    </div>
+  </div>
+  <div class="cr"><span>© 2026 مركز د. أحمد توفيق لأمراض القلب — كل الحقوق محفوظة.</span><span>صفحة تجريبية من إعداد مصطفى عبد الواحد — للعرض فقط</span></div>
+</div></footer>
+
+<script>
 (function(){
-'use strict';
-var C=window.CLINIC;
-var $=function(s,r){return (r||document).querySelector(s);};
-var DAYS_AR=['الأحد','الاتنين','التلات','الأربع','الخميس','الجمعة','السبت'];
-var DAYS_KEY=['sun','mon','tue','wed','thu','fri','sat'];
-function fmtTime(t){var p=String(t).split(':'),h=+p[0],m=p[1];var ap=h<12?'ص':'م';var hh=h%12;if(hh===0)hh=12;return hh+':'+m+' '+ap;}
-function money(n){return Number(n||0).toLocaleString('en-US');}
-function showPrices(){return C.showPrices!==false;}
-
-function servicesHTML(){
-  return C.services.map(function(s){
-    return '<div class="svc"><b>'+s.name+'</b><span>مدة الجلسة '+s.dur+' دقيقة</span>'+
-      (showPrices()?'<div class="price">'+money(s.price)+' ج<em>تقريبي</em></div>'
-                  :'<div class="price" style="font-weight:700;color:var(--muted);font-size:12.5px">السعر تحدده العيادة</div>')+
-      '</div>';
-  }).join('');
-}
-function hoursRows(){
-  return [[0,'الأحد'],[1,'الاتنين'],[2,'التلات'],[3,'الأربع'],[4,'الخميس'],[5,'الجمعة'],[6,'السبت']].map(function(x){
-    var h=C.hours[DAYS_KEY[x[0]]];
-    var today=new Date().getDay()===x[0];
-    return '<tr class="'+(today?'today ':'')+(h?'':'closed')+'"><td>'+x[1]+'</td><td>'+(h?fmtTime(h[0])+' — '+fmtTime(h[1]):'مقفول')+'</td></tr>';
-  }).join('');
-}
-function opts(){
-  return C.services.map(function(s){return '<option value="'+s.name+'">'+s.name+'</option>';}).join('');
-}
-function message(){
-  var name=($('#fName')||{}).value||'';
-  var phone=($('#fPhone')||{}).value||'';
-  var svc=($('#fSvc')||{}).value||'';
-  var note=($('#fNote')||{}).value||'';
-  var lines=['مرحبًا، عايز أحجز ميعاد في '+C.name+'.','الاسم: '+(name.trim()||'—'),'الموبايل: '+(phone.trim()||'—'),'الخدمة: '+svc];
-  if(note.trim()) lines.push('ملاحظة: '+note.trim());
-  return lines.join('\n');
-}
-function waHref(){ return 'https://wa.me/'+C.whatsapp+'?text='+encodeURIComponent(message()); }
-
-function topHTML(){
-  return '<div class="brand"><div class="logo">'+C.name.trim().charAt(0)+'</div>'+
-      '<div>'+C.name+'<small>'+[C.specialty,C.doctor].filter(Boolean).join(' · ')+'</small></div></div>'+
-    '<div class="tabs">'+
-      '<a class="tab" href="#services">الخدمات</a>'+
-      '<a class="tab" href="#hours">المواعيد</a>'+
-      '<a class="tab" href="#book" style="background:var(--p);border-color:var(--p);color:#fff">احجز</a>'+
-    '</div>';
-}
-function bodyHTML(){
-  var hoursLabel=C.hoursLabel||'بالمواعيد';
-  return ''+
-  '<section class="hero"><div class="hero-in">'+
-    '<div>'+
-      '<span class="kicker">● حجز على واتساب — من غير مكالمات ولا انتظار</span>'+
-      '<h1>'+C.name+'<br><span style="font-size:.6em;opacity:.92">'+C.specialty+'</span></h1>'+
-      '<p class="lead">'+C.tagline+'</p>'+
-      '<div class="cta-row">'+
-        '<a class="btn lg" href="#book">احجز ميعادك</a>'+
-        '<a class="btn ghost lg" href="tel:'+C.phone.replace(/[^\d+]/g,'')+'">اتصل بينا</a>'+
-      '</div>'+
-    '</div>'+
-    '<div class="hero-card">'+
-      '<b>العيادة في سطر</b>'+
-      '<div class="row"><span>التخصص</span><b>'+C.specialty+'</b></div>'+
-      '<div class="row"><span>المواعيد</span><b>'+hoursLabel+'</b></div>'+
-      '<div class="row"><span>العنوان</span><b style="max-width:190px;text-align:left">'+C.address+'</b></div>'+
-      '<div class="row"><span>التليفون</span><b dir="ltr">'+C.phone+'</b></div>'+
-    '</div>'+
-  '</div></section>'+
-
-  '<section class="sect" id="services"><div class="sect-head"><h2>الخدمات</h2><span>اختار الخدمة اللي محتاجها واحجز في دقيقة</span></div>'+
-    '<div class="grid-svc">'+servicesHTML()+'</div></section>'+
-
-  '<section class="sect" id="book"><div class="grid2">'+
-    '<div class="card">'+
-      '<h2 class="h2">احجز ميعادك</h2>'+
-      '<p class="sub">اكتب بياناتك واضغط الزرار — الرسالة بتوصل واتساب العيادة على طول، والعيادة بترد عليك تأكد الميعاد.</p>'+
-      '<div class="field"><label for="fName">اسم المريض</label><input id="fName" type="text" placeholder="مثال: أحمد سمير" autocomplete="name"></div>'+
-      '<div class="field"><label for="fPhone">رقم الموبايل</label><input id="fPhone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" dir="ltr" autocomplete="tel"></div>'+
-      '<div class="field"><label for="fSvc">الخدمة</label><select id="fSvc">'+opts()+'</select></div>'+
-      '<div class="field"><label for="fNote">ملاحظة (اختياري)</label><textarea id="fNote" rows="2" placeholder="مثال: عايز أحجز بكرة بعد العصر"></textarea></div>'+
-      '<button class="btn wa wide lg" id="go">احجز على واتساب</button>'+
-      '<p class="hint" id="err" style="color:#c0392b;min-height:18px;margin-top:8px"></p>'+
-    '</div>'+
-    '<div class="card" style="display:flex;flex-direction:column">'+
-      '<h3>الرسالة اللي هتوصل العيادة</h3>'+
-      '<div class="note-box" id="prev" style="white-space:pre-line;font-size:13.5px;line-height:1.9;flex:1">'+message()+'</div>'+
-      '<p class="hint" style="margin-top:10px">بتتفتح على واتساب العيادة جاهزة — المريض بيبعتها بضغطة.</p>'+
-    '</div>'+
-  '</div></section>'+
-
-  '<section class="sect" id="hours"><div class="grid2">'+
-    '<div class="card"><h3>مواعيد العمل</h3><table class="hours">'+hoursRows()+'</table></div>'+
-    '<div class="card"><h3>العيادة</h3>'+
-      '<div class="info-line"><div class="ic">📍</div><div><b>العنوان</b>'+C.address+'</div></div>'+
-      '<div class="info-line"><div class="ic">☎</div><div><b>التليفون / واتساب</b><span dir="ltr">'+C.phone+'</span></div></div>'+
-      '<div class="info-line"><div class="ic">🩺</div><div><b>التخصص</b>'+C.specialty+(C.doctor?' — '+C.doctor:'')+'</div></div>'+
-      '<a class="btn wa wide" style="margin-top:14px" href="#book">احجز على واتساب</a>'+
-    '</div>'+
-  '</div></section>'+
-
-  '<div class="foot"><div><b>'+C.name+'</b> · '+C.address+'</div><div dir="ltr">'+C.phone+'</div></div>';
-}
-
-function paint(){
-  $('#topIn').innerHTML=topHTML();
-  $('#app').innerHTML=bodyHTML();
-  ['fName','fPhone','fSvc','fNote'].forEach(function(id){
-    var el=$('#'+id); if(!el) return;
-    el.addEventListener('input',function(){ var p=$('#prev'); if(p) p.textContent=message(); });
-    el.addEventListener('change',function(){ var p=$('#prev'); if(p) p.textContent=message(); });
-  });
+  var WA="201067676087", NAME="مركز د. أحمد توفيق لأمراض القلب";
+  var $=function(s){return document.querySelector(s);};
+  function msg(){
+    var n=($('#fName').value||'').trim(), ph=($('#fPhone').value||'').replace(/\s/g,''), sv=$('#fSvc').value;
+    var lines=['مرحبًا، عايز أحجز ميعاد في '+NAME+'.','الاسم: '+(n||'—'),'الموبايل: '+(ph||'—'),'الخدمة: '+sv];
+    return lines.join('\n');
+  }
+  window.BOOK={msg:msg,href:function(){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(msg());}};
   $('#go').addEventListener('click',function(){
-    var name=($('#fName').value||'').trim(), phone=($('#fPhone').value||'').replace(/\s/g,'');
-    var err=$('#err'); err.textContent='';
-    if(name.length<2){ err.textContent='اكتب اسم المريض'; $('#fName').focus(); return; }
-    if(!/^0\d{9,10}$/.test(phone)){ err.textContent='رقم الموبايل مش مظبوط — اكتبه زي 01xxxxxxxxx'; $('#fPhone').focus(); return; }
-    window.open(waHref(),'_blank');
+    var n=($('#fName').value||'').trim(), ph=($('#fPhone').value||'').replace(/\s/g,'');
+    var m=$('#msg'); m.innerHTML='';
+    if(n.length<2){ m.innerHTML='<b>اكتب اسم المريض</b>'; $('#fName').focus(); return; }
+    if(!/^0\d{9,10}$/.test(ph)){ m.innerHTML='<b>رقم الموبايل مش مظبوط — اكتبه زي 01xxxxxxxxx</b>'; $('#fPhone').focus(); return; }
+    window.open(window.BOOK.href(),'_blank');
   });
-}
-window.PAGE={message:message,waHref:waHref,paint:paint};
-if(document.readyState!=='loading') paint(); else document.addEventListener('DOMContentLoaded',paint);
 })();
 </script>
-</body>
-</html>
+</body></html>
